@@ -1,5 +1,5 @@
 
-# SoftEther VPN - Cockpit Plugin
+# SoftEther VPN Manager - Cockpit Plugin 2.1.4.7 beta
 
 A modern, web-based management interface for SoftEther VPN, built as a plugin for [Cockpit](https://cockpit-project.org/). 
 
